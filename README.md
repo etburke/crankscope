@@ -1,4 +1,4 @@
-# Crank signal test harness
+# crankscope: crank signal test harness
 
 A bench tool for diagnosing a **0 RPM while cranking** (or intermittent RPM) problem on a Gen IV LS
 (58x crank) swap, here an LY5 5.3L with a PSI-reflashed E38 PCM in an '87 FJ60.
@@ -221,7 +221,7 @@ While the app runs it also serves an MCP endpoint on this computer only (`http:/
 `CRANK_MCP_PORT` for another port, and restart the app after changing code). The sidebar's **AI access** block
 shows the URL and the command to add it to Claude Code:
 
-    claude mcp add --transport http ls-swap http://127.0.0.1:8765/mcp
+    claude mcp add --transport http crankscope http://127.0.0.1:8765/mcp
 
 Any MCP client that speaks streamable HTTP can use it. The endpoint is not reachable from the network and has no
 password.

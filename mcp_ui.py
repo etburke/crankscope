@@ -9,7 +9,7 @@ def _set_ai_control(ctrl) -> None:
 def ai_panel(ctrl, status) -> None:
     if status.state == "running":
         st.caption("MCP server (this computer only):")
-        st.code(f"claude mcp add --transport http ls-swap {status.url}", language=None)
+        st.code(f"claude mcp add --transport http crankscope {status.url}", language=None)
     else:
         st.warning(f"The MCP server is not running: {status.message}")
     st.toggle("Allow AI control", value=ctrl.ai_control, key="ai_control", on_change=_set_ai_control, args=(ctrl,),
