@@ -644,7 +644,7 @@ def test_ai_access_block_shows_the_endpoint_and_starts_with_control_off(at):
     assert at.sidebar.toggle(key="ai_control").value is False
     assert get_controller().ai_control is False
     codes = [c.value for c in at.sidebar.code]
-    assert any(c.startswith("claude mcp add --transport http ls-swap http://127.0.0.1:") and c.endswith("/mcp")
+    assert any(c.startswith("claude mcp add --transport http crankscope http://127.0.0.1:") and c.endswith("/mcp")
                for c in codes)
 
 

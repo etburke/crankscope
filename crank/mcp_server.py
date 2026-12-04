@@ -54,7 +54,7 @@ class McpHandle:
 
 def build_server(ctrl) -> MCPServer:
     tools = Tools(ctrl)
-    server = MCPServer("ls-swap crank harness", instructions=INSTRUCTIONS)
+    server = MCPServer("crankscope", instructions=INSTRUCTIONS)
     for name in TOOL_NAMES:
         server.tool(name=name)(getattr(tools, name))
     return server
